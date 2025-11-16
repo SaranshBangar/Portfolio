@@ -112,7 +112,7 @@ const CustomBot: React.FC<{
     setIsLoading(true);
 
     try {
-      const model = genAI.getGenerativeModel({ model: "gemini-1.5-pro-002" });
+      const model = genAI.getGenerativeModel({ model: "gemini-flash-latest" });
 
       const fullPrompt = `${PERSONAL_CONTEXT}\n\nUser Question: ${input}`;
 
