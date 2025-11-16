@@ -11,31 +11,44 @@ import { PointerHighlight } from "./ui/pointer-highlight";
 
 const SideCard = () => {
   const skills = [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Next.js",
-    "Tailwind",
-    "shadcn",
-    "Material UI",
-    "Chakra UI",
-    "Node.js",
-    "Express",
-    "Hono",
     "C",
     "C++",
     "Python",
+    "JavaScript",
+    "TypeScript",
+    "SQL",
+
+    "HTML",
+    "CSS",
+    "SASS",
+    "Tailwind",
+    "Material UI",
+    "Chakra UI",
+    "shadcn",
+    "React",
+    "Next.js",
+    "Vue.js",
+    "Nuxt.js",
+    "3Forge",
+    "Zustand",
+
+    "Node.js",
+    "Express",
+    "Hono",
+    "REST API",
+    "JWT",
+    "Appwrite",
+    "Supabase",
+
     "MongoDB",
     "PostgreSQL",
     "MySQL",
+    "SQLite",
+    "Snowflake",
+
     "Git",
     "GitHub",
-    "Docker",
-    "REST API",
     "Vercel",
-    "Netlify",
   ];
 
   const handleShare = async () => {
@@ -46,7 +59,6 @@ Full Stack Developer
 Contact :
 Email => saranshbangad@gmail.com
 Phone => +91 9462239589
-GitHub => https://github.com/SaranshBangar
 
 Skills => ${skills.join(", ")}
     `.trim();
@@ -81,7 +93,7 @@ Skills => ${skills.join(", ")}
     },
     {
       icon: Github,
-      href: "https://github.com/SaranshBangar",
+
       label: "GitHub",
       content: "SaranshBangar",
     },
@@ -99,7 +111,7 @@ Skills => ${skills.join(", ")}
         <div className="absolute inset-0 z-0" />
         <div className="relative z-10">
           <Avatar className="w-24 h-24 mx-auto mb-4 ring-4 ring-background">
-            <AvatarImage src="/profilePicture.jpg" alt="Saransh Bangar" className="object-cover" />
+            <AvatarImage src="/profilePicture.png" alt="Saransh Bangar" className="object-cover" />
             <AvatarFallback>SB</AvatarFallback>
           </Avatar>
           <CardTitle className="text-2xl font-bold text-center">Saransh Bangar</CardTitle>

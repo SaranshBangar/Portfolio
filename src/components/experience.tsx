@@ -10,7 +10,9 @@ const Experience = () => {
       role: "Technical Apprentice",
       company: "Morgan Stanley",
       period: "Aug 2025 - Present",
-      bulletPoints: [],
+      bulletPoints: [
+        "Worked on implementing several internal tools to improve the efficiency of Electronic Trading Systems for the firm using Python, 3Forge and Snowflake",
+      ],
       link: "https://www.morganstanley.com",
       companyLogo: "/company_logos/morgan_stanley_logo.png",
     },

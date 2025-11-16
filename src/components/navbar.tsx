@@ -30,11 +30,6 @@ const NavBar = () => {
       href: "https://www.linkedin.com/in/saransh-bangar/",
       label: "LinkedIn",
     },
-    {
-      icon: <SiLeetcode className="size-5" />,
-      href: "https://leetcode.com/u/SaranshBangar/",
-      label: "LeetCode",
-    },
   ];
 
   const handleThemeChange = (event: React.MouseEvent) => {

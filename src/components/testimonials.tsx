@@ -6,25 +6,31 @@ const Testimonials = () => {
   const testimonials = [
     {
       id: 1,
-      text: "Saransh's dedication to his work is commendable. He's always eager to learn and improve, and his passion for coding is truly inspiring.",
+      text: "Saransh is an exceptional developer who brings both deep technical expertise and a fantastic collaborative spirit to the team. He consistently delivered high-quality code and played a key role in our firm. His problem-solving skills and dedication are a huge asset to our team.",
+      author: "Gayathri S, Manager at Morgan Stanley",
+      authorLinkedin: "https://www.linkedin.com/in/gayathri-shankaran-79560b151/",
+    },
+    {
+      id: 2,
+      text: "Saransh's dedication is commendable. He's a quick learner, constantly driven to improve, and his passion for coding is truly inspiring.",
       author: "Akansha Srivastava, Founder at Erino",
       authorLinkedin: "https://www.linkedin.com/in/akansha-srivastava/",
     },
     {
-      id: 2,
-      text: "Working with Saransh was a pleasure. His technical skills are top-notch, and he always goes above and beyond to ensure project success.",
+      id: 3,
+      text: "It was a pleasure working with Saransh. His technical skills are top-notch, and he consistently goes above and beyond to ensure project success.",
       author: "Kuenzang, Co-founder at Erino",
       authorLinkedin: "https://www.linkedin.com/in/kuenzang-sherub/",
     },
     {
-      id: 3,
-      text: "Saransh showed remarkable proficiency in frontend development, quickly adapting to our workflow and technologies.",
+      id: 4,
+      text: "Saransh showed remarkable proficiency in frontend development. He adapted quickly to our workflow and technologies, making an immediate impact.",
       author: "Vaibhav Agarwal, CEO at Falcon AI",
       authorLinkedin: "https://www.linkedin.com/in/mrvaibhav98/",
     },
     {
-      id: 4,
-      text: "Saransh is a great coder with the right mindset. He took initiative and always had a great attitude. His technical skills and approach to problem-solving are impressive.",
+      id: 5,
+      text: "Saransh is a great coder with the right mindset. He's a self-starter who takes initiative, and his impressive technical skills and problem-solving approach were invaluable.",
       author: "Rishab Raj, Founder at STRMLY",
       authorLinkedin: "https://www.linkedin.com/in/rishab-raj-34281122a",
     },

@@ -131,3 +131,12 @@ body::-webkit-scrollbar {
 .terminal-scrollbar::-webkit-scrollbar-thumb {
   background: #4af626;
 }
+
+.hidden-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hidden-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

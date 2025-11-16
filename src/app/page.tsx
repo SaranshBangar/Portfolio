@@ -18,7 +18,7 @@ export default function Resume() {
       <StickyBanner className="text-white dark:text-black dark:bg-[#FFD700] bg-[#8888CC]" hideOnScroll>
         <p className="mx-0 max-w-[90%] drop-shadow-md text-center">
           Check out the latest updates on my portfolio specially developed for developers!{" "}
-          <LinkPreview url="https://www.saransh-bangar.xyz/dev" className="underline text-white dark:text-black">
+          <LinkPreview url="https://www.bangarji.com/dev" className="underline text-white dark:text-black">
             Click here to explore
           </LinkPreview>
         </p>
@@ -37,7 +37,7 @@ export default function Resume() {
 
       <main className={`container mx-auto px-4 py-8 z-50`}>
         <div className="grid gap-8 md:grid-cols-[300px_1fr]">
-          <aside className="md:sticky md:top-24 md:h-[calc(100vh-6rem)] overflow-y-auto">
+          <aside className="md:sticky md:top-24 md:h-[calc(100vh-6rem)] overflow-y-auto hidden-scrollbar">
             <SideCard />
           </aside>
 
