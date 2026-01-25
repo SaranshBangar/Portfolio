@@ -7,7 +7,7 @@ const Testimonials = () => {
     {
       id: 1,
       text: "Saransh is an exceptional developer who brings both deep technical expertise and a fantastic collaborative spirit to the team. He consistently delivered high-quality code and played a key role in our firm. His problem-solving skills and dedication are a huge asset to our team.",
-      author: "Gayathri S, Manager at Morgan Stanley",
+      author: "Gayathri S, Director at Morgan Stanley",
       authorLinkedin: "https://www.linkedin.com/in/gayathri-shankaran-79560b151/",
     },
     {
