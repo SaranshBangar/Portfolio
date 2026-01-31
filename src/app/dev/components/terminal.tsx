@@ -1,7 +1,6 @@
 "use client";
 
 import { TerminalCommandOutput, TerminalCommands } from "../lib/data";
-import { TerminalAIOutput } from "../lib/terminal-ai-output";
 import { useState, useRef, useEffect } from "react";
 
 interface TerminalEntry {
@@ -59,7 +58,7 @@ const Terminal = () => {
       if (TerminalCommands.includes(command)) {
         output = TerminalCommandOutput[command as keyof typeof TerminalCommandOutput];
       } else {
-        output = await TerminalAIOutput(command);
+        output = `Command not found: ${command}. Available commands: help, about, projects, skills, experience, contact, education, certifications, clear`;
       }
 
       setHistory((prev) => prev.map((entry, index) => (index === prev.length - 1 ? { ...entry, output, isLoading: false } : entry)));

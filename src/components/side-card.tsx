@@ -26,6 +26,7 @@ const SideCard = () => {
     "Chakra UI",
     "shadcn",
     "React",
+    "Angular",
     "Next.js",
     "Vue.js",
     "Nuxt.js",
