@@ -37,7 +37,11 @@ const Terminal = () => {
   const handleKeyDown = async (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter") {
       e.preventDefault();
-      const command = currentInput.trim();
+      let command = currentInput.trim();
+
+      if (showSuggestions && selectedSuggestion >= 0) {
+        command = filteredCommands[selectedSuggestion];
+      }
 
       if (command === "") return;
 
@@ -86,7 +90,7 @@ const Terminal = () => {
   };
 
   return (
-    <section className="relative">
+    <section className="relative h-full min-h-[50vh]" onClick={() => inputRef.current?.focus()}>
       <section className="border-b-[1px] border-[#4AF626] bg-background pb-2 max-lg:-m-2">
         {TerminalCommands.map((command, index) => (
           <span key={index} className="text-[#4AF626]">

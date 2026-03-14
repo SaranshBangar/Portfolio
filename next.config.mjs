@@ -2,7 +2,13 @@
 const nextConfig = {
   images: {
     dangerouslyAllowSVG: true,
-    domains: ["images.unsplash.com", "res.cloudinary.com", "www.google.com", "api.microlink.io", "peerlist.io"],
+    remotePatterns: [
+      { hostname: "images.unsplash.com" },
+      { hostname: "res.cloudinary.com" },
+      { hostname: "www.google.com" },
+      { hostname: "api.microlink.io" },
+      { hostname: "peerlist.io" },
+    ],
   },
   typescript: {
     ignoreBuildErrors: true,
