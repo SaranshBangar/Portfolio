@@ -9,6 +9,7 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import Image from "next/image";
 import { LinkPreview } from "./ui/link-preview";
+import RotatingText from "./rotating-text";
 
 const NavBar = () => {
   const { theme, setTheme } = useTheme();
@@ -53,13 +54,19 @@ const NavBar = () => {
           onMouseEnter={() => setShowUpvote(true)}
           onMouseLeave={() => setShowUpvote(false)}
         >
-          <Image
-            src={`https://peerlist.io/api/v1/projects/embed/PRJHBARD8OJ96EPMA3EAAE998RKEDQ?showUpvote=${showUpvote}&theme=${
-              theme === "dark" ? "dark" : "light"
-            }`}
-            alt="Saransh's Personal Website"
-            width={showUpvote ? 218 : 180}
-            height={showUpvote ? 50 : 50}
+          <RotatingText
+            texts={["Software Developer", "UX Designer", "Chai Lover"]}
+            mainClassName={`px-2 sm:px-2 md:px-3 ${
+              theme === "dark" ? "border-[1px] border-[#FFD700]/80 bg-black" : "border-[1px] border-[#8888CC] bg-white"
+            } text-primary overflow-hidden py-0.5 sm:py-1 md:py-2 justify-center rounded-lg text-md md:text-lg`}
+            staggerFrom={"last"}
+            initial={{ y: "100%" }}
+            animate={{ y: 0 }}
+            exit={{ y: "-120%" }}
+            staggerDuration={0.025}
+            splitLevelClassName="overflow-hidden pb-0.5 sm:pb-1 md:pb-1"
+            transition={{ type: "spring", damping: 30, stiffness: 400 }}
+            rotationInterval={5000}
           />
         </a>
       </LinkPreview>

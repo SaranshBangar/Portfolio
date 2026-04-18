@@ -20,7 +20,7 @@ const Connect = () => {
   const [isLoading, setIsLoading] = useState(false);
   const buttonRef = useRef<StatefulButtonRef>(null);
 
-  const subjectOptions = ["General Inquiry", "Project Collaboration", "Job Opportunity", "Freelance Work", "Other"];
+  const subjectOptions = ["General Inquiry", "Project Collaboration", "Job Opportunity", "Other"];
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { name, value } = e.target;
@@ -60,7 +60,7 @@ const Connect = () => {
         process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!,
         process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID!,
         templateParams,
-        process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!
+        process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!,
       );
 
       toast.success("Message sent successfully!");

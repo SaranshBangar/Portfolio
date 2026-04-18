@@ -14,7 +14,7 @@ const Projects = () => {
       description:
         "Created a Google Drive clone with comprehensive file management and storage capabilities for SRM Institute of Science and Technology.",
       tags: ["Next.js", "TypeScript", "Tailwind CSS", "Appwrite"],
-      liveLink: "https://www.cloudsrm.xyz",
+      liveLink: "https://cloud-srm.vercel.app/",
       githubRepo: "https://github.com/SaranshBangar/CloudSRM",
     },
     {

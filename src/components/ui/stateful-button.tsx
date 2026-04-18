@@ -31,7 +31,7 @@ export const StatefulButton = forwardRef<StatefulButtonRef, ButtonProps>(({ clas
       },
       {
         duration: 0.2,
-      }
+      },
     );
   };
 
@@ -46,7 +46,7 @@ export const StatefulButton = forwardRef<StatefulButtonRef, ButtonProps>(({ clas
       },
       {
         duration: 0.2,
-      }
+      },
     );
     await animate(
       ".check",
@@ -57,7 +57,7 @@ export const StatefulButton = forwardRef<StatefulButtonRef, ButtonProps>(({ clas
       },
       {
         duration: 0.2,
-      }
+      },
     );
 
     setTimeout(async () => {
@@ -70,7 +70,7 @@ export const StatefulButton = forwardRef<StatefulButtonRef, ButtonProps>(({ clas
         },
         {
           duration: 0.2,
-        }
+        },
       );
       setState("idle");
     }, 2000);
@@ -87,7 +87,7 @@ export const StatefulButton = forwardRef<StatefulButtonRef, ButtonProps>(({ clas
       },
       {
         duration: 0.2,
-      }
+      },
     );
     await animate(
       ".error",
@@ -98,7 +98,7 @@ export const StatefulButton = forwardRef<StatefulButtonRef, ButtonProps>(({ clas
       },
       {
         duration: 0.2,
-      }
+      },
     );
 
     setTimeout(async () => {
@@ -111,7 +111,7 @@ export const StatefulButton = forwardRef<StatefulButtonRef, ButtonProps>(({ clas
         },
         {
           duration: 0.2,
-        }
+        },
       );
       setState("idle");
     }, 3000);
@@ -128,7 +128,7 @@ export const StatefulButton = forwardRef<StatefulButtonRef, ButtonProps>(({ clas
       },
       {
         duration: 0.2,
-      }
+      },
     );
   };
 
@@ -160,11 +160,11 @@ export const StatefulButton = forwardRef<StatefulButtonRef, ButtonProps>(({ clas
       case "loading":
         return "bg-transparent hover:ring-green-500";
       case "success":
-        return "bg-green-500 hover:ring-green-500";
+        return "border-[2px] text-black dark:text-white border-green-500 hover:ring-green-500";
       case "error":
         return "bg-yellow-500 hover:ring-yellow-500";
       default:
-        return "bg-green-500 hover:ring-green-500";
+        return "border-[2px] text-black dark:text-white border-green-500 hover:ring-green-500";
     }
   };
 
@@ -176,8 +176,8 @@ export const StatefulButton = forwardRef<StatefulButtonRef, ButtonProps>(({ clas
       layoutId="button"
       ref={scope}
       className={cn(
-        `flex min-w-[120px] cursor-pointer items-center justify-center gap-2 rounded-full px-4 py-2 font-medium text-white ring-offset-2 transition duration-200 hover:ring-2 dark:ring-offset-black ${getButtonColor()}`,
-        className
+        `flex min-w-[120px] cursor-pointer items-center justify-center gap-2 rounded-full px-4 py-2 font-medium text-black dark:text-white ring-offset-2 transition duration-200 hover:ring-2 dark:ring-offset-black ${getButtonColor()}`,
+        className,
       )}
       {...buttonProps}
       onClick={handleClick}
@@ -224,7 +224,7 @@ const Loader = () => {
       strokeWidth="2"
       strokeLinecap="round"
       strokeLinejoin="round"
-      className="loader text-white"
+      className="loader text-black dark:text-white"
     >
       <path stroke="none" d="M0 0h24v24H0z" fill="none" />
       <path d="M12 3a9 9 0 1 0 9 9" />
@@ -253,7 +253,7 @@ const CheckIcon = () => {
       strokeWidth="2"
       strokeLinecap="round"
       strokeLinejoin="round"
-      className="check text-white"
+      className="check text-black dark:text-white"
     >
       <path stroke="none" d="M0 0h24v24H0z" fill="none" />
       <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />

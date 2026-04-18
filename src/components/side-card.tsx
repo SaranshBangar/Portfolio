@@ -8,6 +8,7 @@ import { Mail, Phone, Share2, Github } from "lucide-react";
 import { Button } from "./ui/button";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "./ui/tooltip";
 import { PointerHighlight } from "./ui/pointer-highlight";
+import { ConfettiButton } from "./ui/confetti";
 
 const SideCard = () => {
   const skills = [
@@ -55,19 +56,19 @@ const SideCard = () => {
   const handleShare = async () => {
     const contactInfo = `
 Saransh Bangar
-Full Stack Developer
+Software Developer
 
-Contact :
+Portfolio => https://www.bangarji.com/
+Linkedin => https://www.linkedin.com/in/saransh-bangar/
+
 Email => saranshbangad@gmail.com
 Phone => +91 9462239589
-
-Skills => ${skills.join(", ")}
     `.trim();
 
     try {
       if (navigator.share) {
         await navigator.share({
-          title: "Saransh Bangar - Full Stack Developer",
+          title: "Saransh Bangar - Software Developer",
           text: contactInfo,
         });
       } else {
@@ -94,7 +95,7 @@ Skills => ${skills.join(", ")}
     },
     {
       icon: Github,
-
+      href: "https://github.com/SaranshBangar",
       label: "GitHub",
       content: "SaranshBangar",
     },
@@ -108,22 +109,24 @@ Skills => ${skills.join(", ")}
 
   return (
     <Card className="w-full max-w-md mx-auto overflow-hidden">
-      <CardHeader className="relative pb-0">
+      <CardHeader className="relative pb-0 flex flex-col items-center">
         <div className="absolute inset-0 z-0" />
         <div className="relative z-10">
-          <Avatar className="w-24 h-24 mx-auto mb-4 ring-4 ring-background">
-            <AvatarImage src="/profilePicture.png" alt="Saransh Bangar" className="object-cover" />
-            <AvatarFallback>SB</AvatarFallback>
-          </Avatar>
-          <CardTitle className="text-2xl font-bold text-center">Saransh Bangar</CardTitle>
-          <CardDescription className="flex justify-center text-primary/80">
-            <PointerHighlight>
-              <span className="p-2"> Full Stack Developer </span>
-            </PointerHighlight>
-          </CardDescription>
+          <ConfettiButton
+            options={{
+              get angle() {
+                return Math.random() * 360;
+              },
+            }}
+          >
+            <Avatar className="w-24 h-24 mx-auto mb-4 ring-4 ring-background hover:scale-105 hover:rotate-6 transition-all duration-300">
+              <AvatarImage src="/profilePicture.png" alt="Saransh Bangar" className="object-cover" />
+              <AvatarFallback>SB</AvatarFallback>
+            </Avatar>
+          </ConfettiButton>
         </div>
       </CardHeader>
-      <CardContent className="pt-6 space-y-6">
+      <CardContent className="pt-2 space-y-6">
         <div className="flex justify-center space-x-4">
           {contactItems.map((item, index) => (
             <TooltipProvider key={index}>
