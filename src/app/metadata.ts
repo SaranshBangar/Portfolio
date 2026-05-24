@@ -1,4 +1,10 @@
-import { Metadata } from "next";
+import { Metadata, Viewport } from "next";
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+};
 
 export const metadata: Metadata = {
   title: "Saransh Bangar - SDE",
@@ -64,11 +70,6 @@ export const metadata: Metadata = {
     description: "Software Development Engineer specializing in React, Next.js, and modern web technologies. View my projects and experience.",
     creator: "@SaranshBangar",
     images: ["/profilePicture.jpg"],
-  },
-  viewport: {
-    width: "device-width",
-    initialScale: 1,
-    maximumScale: 5,
   },
   icons: {
     icon: [{ url: "/favicon.ico" }],

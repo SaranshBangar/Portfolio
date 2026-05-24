@@ -1,28 +1,14 @@
-"use client";
-
-import { Inter } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
-import SelectionStyler from "@/components/selection-styler";
 import { Toaster } from "sonner";
-import { useEffect } from "react";
-import { usePathname } from "next/navigation";
 
-const inter = Inter({ subsets: ["latin"] });
+export { metadata, viewport } from "./metadata";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  useEffect(() => {
-    document.title = "Saransh Bangar - SDE";
-  }, []);
-
-  const pathname = usePathname();
-
   return (
-    <html lang="en" className={inter.className}>
+    <html lang="en" suppressHydrationWarning>
       <body>
-        {" "}
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
-          <SelectionStyler />
+        <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
           {children}
           <Toaster richColors position="top-right" />
         </ThemeProvider>
