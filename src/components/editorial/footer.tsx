@@ -70,6 +70,11 @@ export default function Footer() {
                 Peerlist
               </a>
             </div>
+            <div>
+              <a href="https://stubby.site/status/bangarji" target="_blank" rel="noreferrer">
+                Status
+              </a>
+            </div>
           </div>
           <div>
             <div style={{ fontFamily: "var(--mono)", fontSize: 11, color: "var(--muted)", letterSpacing: "0.08em", marginBottom: 8 }}>EASTER EGG</div>
