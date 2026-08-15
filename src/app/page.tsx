@@ -13,44 +13,39 @@ type Project = {
 
 const projects: Project[] = [
   {
-    id: "project-1",
-    title: "CloudSRM",
-    type: "Cloud storage",
-    live: "https://cloud-srm.vercel.app/",
-    code: "https://github.com/SaranshBangar/CloudSRM",
+    id: "strattice",
+    title: "Strattice",
+    type: "Algorithmic trader",
+    live: "https://strattice.in/",
+    code: "https://github.com/SaranshBangar/strattice",
   },
   {
-    id: "project-2",
-    title: "IdeaClinic",
-    type: "Forum platform",
-    live: "https://ideaclinic-forum.vercel.app/",
-    code: "https://github.com/founder-srm/ideaclinic_forum",
+    id: "briefly",
+    title: "Briefly",
+    type: "Newsletter",
+    live: "https://www.getbrief.info/",
+    code: "https://github.com/SaranshBangar/briefly",
   },
   {
-    id: "project-3",
-    title: "Course-GPT",
-    type: "AI tooling",
-    live: "https://kalvium-course-gpt.vercel.app/",
-    code: "https://github.com/SaranshBangar/course-gpt",
+    id: "provely_dev",
+    title: "provenly.dev",
+    type: "Certification platform",
+    live: "https://www.provenly.dev/",
+    code: "https://github.com/SaranshBangar/provenly.dev",
   },
   {
-    id: "project-4",
-    title: "GPU Dash",
-    type: "Systems dashboard",
-    code: "https://github.com/Tom-Dick-Harry/gpu-dash-tdh",
+    id: "stubby",
+    title: "Stubby",
+    type: "Dev tooling",
+    live: "https://stubby.site/",
+    code: "https://github.com/SaranshBangar/stubby",
   },
   {
-    id: "project-5",
-    title: "ZipIt",
-    type: "Gov-tech",
-    code: "https://github.com/SaranshBangar/PMSSS-Student-Website",
-  },
-  {
-    id: "project-6",
-    title: "CarHub",
-    type: "Marketplace UI",
-    live: "https://car-rental-saransh-bangar.vercel.app/",
-    code: "https://github.com/SaranshBangar/Car_Rental_NextJS",
+    id: "one_to_many",
+    title: "One-to-Many",
+    type: "Content multiplication",
+    live: "https://one-to-many-by-bangar.vercel.app/",
+    code: "https://github.com/SaranshBangar/one-to-many",
   },
 ];
 
@@ -61,7 +56,7 @@ export default function Home() {
     <main className="min-h-screen bg-white px-5 py-12 text-[15px] text-neutral-900 sm:px-6 sm:py-16">
       <div className="mx-auto w-full max-w-[650px]">
         <header id="top">
-          <p className="mt-2 text-[0.78rem] text-neutral-500">Updated 14 Aug 2026</p>
+          <p className="mt-2 text-[0.78rem] text-neutral-500">Updated 15 Aug 2026</p>
         </header>
 
         <section className="mt-8 text-[0.94rem] leading-7 sm:text-[0.96rem]" aria-labelledby="bio-heading">
@@ -69,23 +64,31 @@ export default function Home() {
             Bio
           </h2>
           <p className="mb-4">
-            I’m Saransh Bangar, a product-minded builder based in Bengaluru, Karnataka. I’ve spent time shipping work at{" "}
-            <a href="https://www.morganstanley.com/">Morgan Stanley</a>, <a href="https://erino.io/">Erino</a>, and{" "}
-            <a href="https://www.linkedin.com/company/fuelemy/">Fuelemy</a>, and I still care most about pages that stay clear once the novelty wears
-            off.
-          </p>
-          <p className="mb-4">
-            A lot of my best energy goes into small, useful projects like <a href="https://cloud-srm.vercel.app/">CloudSRM</a>,{" "}
-            <a href="https://ideaclinic-forum.vercel.app/">IdeaClinic</a>, and <a href="https://kalvium-course-gpt.vercel.app/">Course-GPT</a>. I like
-            the tension between speed and taste, and I’m usually happiest when someone like{" "}
-            <a href="https://www.linkedin.com/in/gayathri-shankaran-79560b151/">Gayathri S</a> or{" "}
-            <a href="https://www.linkedin.com/in/akansha-srivastava/">Akansha Srivastava</a> can look at the result and immediately understand what it
-            does.
+            I’m Saransh Bangar, an Analyst at{" "}
+            <a href="https://www.morganstanley.com/" className="underline decoration-dotted underline-offset-2">
+              Morgan Stanley
+            </a>
+            , based in Bengaluru, Karnataka. Before that I built things at{" "}
+            <a href="https://erino.io/" className="underline decoration-dotted underline-offset-2">
+              Erino
+            </a>{" "}
+            and{" "}
+            <a href="https://www.linkedin.com/company/fuelemy/" className="underline decoration-dotted underline-offset-2">
+              Fuelemy
+            </a>
+            , and I still care most about pages that stay clear once the novelty wears off.
           </p>
           <p>
-            When I’m not building, I’m usually sharing notes on <a href="https://x.com/SaranshBangar">X</a>,{" "}
-            <a href="https://instagram.com/saranshbangar">Instagram</a>, or by <a href="mailto:hello@saransh-bangar.xyz">email</a>; those are the
-            easiest ways to reach me if you want to talk product, frontend, or a page that should feel calmer than the average portfolio.
+            I like the tension between speed and taste, shipping fast without losing the parts that make something feel considered. A few things I've
+            built are below. If you want to talk product, frontend, or a page that should feel calmer than the average portfolio, find me on{" "}
+            <a href="https://www.linkedin.com/in/saransh-bangar/" className="underline decoration-dotted underline-offset-2">
+              LinkedIn
+            </a>{" "}
+            or by{" "}
+            <a href="mailto:hello@saransh-bangar.xyz" className="underline decoration-dotted underline-offset-2">
+              email
+            </a>
+            .
           </p>
         </section>
 
@@ -135,7 +138,7 @@ export default function Home() {
         </section>
 
         <footer className="mt-10 border-t border-neutral-200 pt-4">
-          <LiveClock city="Bengaluru, Karnataka" timeZone="Asia/Kolkata" />
+          <LiveClock city="Bengaluru, India" timeZone="Asia/Kolkata" />
         </footer>
       </div>
     </main>

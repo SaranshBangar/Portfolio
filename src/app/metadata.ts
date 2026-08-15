@@ -8,7 +8,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: "Saransh Bangar",
-  description: "A minimalist personal homepage and bio page with writing links and a live clock.",
+  description: "A minimalist personal website",
   generator: "Next.js",
   applicationName: "Saransh Bangar",
   keywords: ["Saransh Bangar", "homepage", "bio", "writing", "Next.js", "personal site"],
@@ -20,14 +20,14 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL("https://www.saransh-bangar.xyz/"),
+  metadataBase: new URL("https://www.bangarji.com/"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "Saransh Bangar",
-    description: "A minimalist personal homepage and bio page with writing links and a live clock.",
-    url: "https://www.saransh-bangar.xyz/",
+    description: "A minimalist personal website",
+    url: "https://www.bangarji.com/",
     siteName: "Saransh Bangar",
     locale: "en_US",
     type: "website",
@@ -36,14 +36,14 @@ export const metadata: Metadata = {
         url: "/og-image.svg",
         width: 1200,
         height: 630,
-        alt: "Saransh Bangar personal homepage",
+        alt: "Saransh Bangar personal website",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Saransh Bangar",
-    description: "A minimalist personal homepage and bio page with writing links and a live clock.",
+    description: "A minimalist personal website",
     creator: "@SaranshBangar",
     images: ["/og-image.svg"],
   },
