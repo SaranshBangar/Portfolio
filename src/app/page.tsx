@@ -53,10 +53,10 @@ export default function Home() {
   const [hoveredProjectId, setHoveredProjectId] = useState<string | null>(null);
 
   return (
-    <main className="min-h-screen bg-white px-5 py-12 text-[15px] text-neutral-900 sm:px-6 sm:py-16">
+    <main className="min-h-screen bg-black text-white px-5 py-12 text-[15px] sm:px-6 sm:py-16">
       <div className="mx-auto w-full max-w-[650px]">
         <header id="top">
-          <p className="mt-2 text-[0.78rem] text-neutral-500">Updated 15 Aug 2026</p>
+          <p className="mt-2 text-[0.78rem] text-neutral-300">Updated 29 Dec 2026</p>
         </header>
 
         <section className="mt-8 text-[0.94rem] leading-7 sm:text-[0.96rem]" aria-labelledby="bio-heading">
@@ -76,11 +76,11 @@ export default function Home() {
             <a href="https://www.linkedin.com/company/fuelemy/" className="underline decoration-dotted underline-offset-2">
               Fuelemy
             </a>
-            , and I still care most about pages that stay clear once the novelty wears off.
+            , and I still care most about pages that stay clear once the novelty wears off
           </p>
           <p>
             I like the tension between speed and taste, shipping fast without losing the parts that make something feel considered. A few things I've
-            built are below. If you want to talk product, frontend, or a page that should feel calmer than the average portfolio, find me on{" "}
+            built are below. If you want to talk product, telemetry, or a page that should feel calmer than the average portfolio, find me on{" "}
             <a href="https://www.linkedin.com/in/saransh-bangar/" className="underline decoration-dotted underline-offset-2">
               LinkedIn
             </a>{" "}
@@ -88,12 +88,11 @@ export default function Home() {
             <a href="mailto:hello@saransh-bangar.xyz" className="underline decoration-dotted underline-offset-2">
               email
             </a>
-            .
           </p>
         </section>
 
-        <section className="mt-10 border-t border-neutral-200 pt-6" aria-labelledby="projects-heading">
-          <h2 id="projects-heading" className="mb-4 text-[0.78rem] font-semibold uppercase tracking-[0.08em] text-neutral-700">
+        <section className="mt-10" aria-labelledby="projects-heading">
+          <h2 id="projects-heading" className="mb-4 text-[0.78rem] font-semibold uppercase tracking-[0.08em] text-neutral-400">
             Projects
           </h2>
 
@@ -116,8 +115,8 @@ export default function Home() {
                     onMouseEnter={() => setHoveredProjectId(project.id)}
                     onMouseLeave={() => setHoveredProjectId(null)}
                   >
-                    <td className="py-2 pr-4 align-top font-medium text-neutral-900">{project.title}</td>
-                    <td className="py-2 pr-4 align-top text-neutral-500">{project.type}</td>
+                    <td className="py-2 pr-4 align-top font-medium text-neutral-100">{project.title}</td>
+                    <td className="py-2 pr-4 align-top text-neutral-300">{project.type}</td>
                     <td className="py-2 align-top whitespace-nowrap text-right">
                       {project.live ? (
                         <a className="ml-3" href={project.live}>
@@ -137,7 +136,7 @@ export default function Home() {
           </table>
         </section>
 
-        <footer className="mt-10 border-t border-neutral-200 pt-4">
+        <footer className="mt-10">
           <LiveClock city="Bengaluru, India" timeZone="Asia/Kolkata" />
         </footer>
       </div>

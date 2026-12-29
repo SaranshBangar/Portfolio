@@ -15,8 +15,7 @@ function formatTime(date: Date, timeZone: string) {
     timeZone,
   })
     .format(date)
-    .replace(/\s+/g, "")
-    .toLowerCase();
+    .replace(/\s+/g, " ");
 }
 
 export default function LiveClock({ city, timeZone }: LiveClockProps) {
